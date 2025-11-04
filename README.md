@@ -24,16 +24,13 @@ Languages & Technologies:<br>
   <li>Develop modern web and desktop applications, apply software architecture best practices, and ensure maintainable codebases</li>
   <li>Combine physics knowledge, infrastructure mindset, and team experience to solve complex business problems</li>
 </ul>
-
-
-<b>🌎 Languages & Background</b>
+<br>
+<b>🌎 Languages & Background</b><br>
 Native Brazilian 🇧🇷; fluent in German 🇩🇪, English 🇬🇧; conversational in Spanish 🇪🇸
-
-Work experience across cultures and technical domains in Berlin
-
-<b>🎨 Beyond IT</b>
-Passionate about music (especially samba!), fitness, photography, arts, history, and political discussions
-
-📬 Contact
+<br><br>
+<b>🎨 Beyond IT</b><br>
+Passionate about music (especially samba, rock and brazilian popular music!), fitness, photography, arts, history, and political discussions
+<br><br>
+<b>📬 Contact</b><br>
 Connect for collaboration or discussion in any of my fluent languages!
 You can reach out via GitHub Issues or <a href="https://www.linkedin.com/in/maxtmpuig/">LinkedIn</a>.
